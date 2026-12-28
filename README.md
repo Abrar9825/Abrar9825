@@ -7,13 +7,15 @@
 
 <div align="center">
  
- 🔭 I’m currently working on **Github Automation**
- 
- 🌱 I’m currently learning **Docker, Supabase, AWS**
+☁️ I provide Cloud-Based Solutions to companies
 
-💬 Ask me about **Node.js, React, MongoDB, MySQL or anything [here](https://github.com/Abrar9825/Abrar9825/issues)**
+⚡ I improve the performance of existing systems
 
-⚡ Fun fact **“Why do programmers prefer dark mode? Because the light attracts bugs!” 😜💻**
+🔭 I love to explore new technologies
+
+💬 Ask me about Cloud, AWS, Docker, Node.js, React, MongoDB, MySQL or anything here
+
+😜 Fun fact “Why do programmers prefer dark mode? Because the light attracts bugs!” 💻
 
  </div>
  <div align="center"> 
